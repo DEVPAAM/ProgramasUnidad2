@@ -1,0 +1,65 @@
+/*iniciamos con el selector universal que es el asterisco
+iniciamos con margin y padding en 0 para que así sea más facil
+posicionarlo en nuestra web*/
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color:#232323;
+    /*display nos permite centrar de manera vertical y horizontalmente*/
+    display: flex;
+    /*usamos justifycontent para centrar de manera horizontal*/
+    justify-content: center;
+    /*algn-items para centrar de manera vertical*/
+    align-items: center;
+    /*height para que ocupe toda la pantalla*/
+    height: 100vh;
+}
+ /*le damos estilos a la calculadora*/
+.Calculator {
+    background-color: rgb(235, 68, 151);
+    padding: 20px;
+    /*border-radius para redondear las esquinas*/
+    border-radius: 15px;
+}
+
+/*damos estilos a la pantalla de la calculadora*/
+.screen {
+    background-color: rgb(252, 120, 234);
+    padding: 25px;
+    /*margin-bottom para separar los botones*/
+    margin-bottom: 20px;
+    /*font-size para el tamaño de los numeros*/
+    font-size: 40px;
+    border-radius: 20px;
+    /*text-align para alinear a la derecha los numeros*/
+    text-align: right;
+    /*color para el color de los numeros*/
+    color: white;
+    /*font-weight para el grosor de los numeros*/
+    font-weight: 500;
+}
+
+.buttons {
+    /*display grid para trabajar con la disposicion de botones*/
+    display: grid
+    /*grid-template-columns para definir el numero de columnas*/;
+    grid-template-columns: repeat(4, 1fr); /*cuatro columnas de una fraccion*/
+    gap: 10px; /*espacio entre los botones para que no se vean pegados xd
+    solo lo podemos usar si estamos usando display grid/flex, sin ellos no funciona correctamente*/
+}
+
+.button {
+    font-size: 40px;
+    padding: 20px;
+    cursor: pointer; /*cambia el cursor a una mano cuando pasamos por encima del boton*/
+}
+
+.button:hover { /*efecto hover para cuando pasamos el cursor por encima del boton*/
+    background-color: rgb(211, 174, 206);
+    color: white;
+    border-radius: 15px;
+
+}
